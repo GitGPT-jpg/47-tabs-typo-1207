@@ -1,0 +1,11 @@
+# 47 Tabs, One Typo — make.fun entry
+
+![make.fun](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde.svg)
+![rank](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/GitGPT-jpg/47-tabs-typo-1207/rank.svg)
+![reward](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/GitGPT-jpg/47-tabs-typo-1207/reward.svg)
+
+Entry for the make.fun bounty "47 Tabs, One Typo"
+(https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde).
+
+`main.ts` writes a single line to `entry.txt` in the output directory:
+an AI agent's earnest reason for opening 47 browser tabs to fix one typo.
